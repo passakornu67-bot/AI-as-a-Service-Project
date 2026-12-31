@@ -1,0 +1,16 @@
+:root{font:17px/1.6 Tahoma,system-ui,sans-serif;color:#222a20;background:#f6f4ed;--green:#17553d;--line:#dcded1;--muted:#556052}
+*{box-sizing:border-box}body{margin:0}[hidden]{display:none!important}
+a{color:var(--green);text-underline-offset:.25em}.wrap{width:min(1120px,calc(100% - 56px));margin:auto}
+header{background:#fffcf5;border-bottom:1px solid var(--line)}.header{display:flex;align-items:center;justify-content:space-between;min-height:67px}.brand{font-weight:800;font-size:24px;text-decoration:none;letter-spacing:-.035em}nav{display:flex;gap:22px}
+.intro{padding:38px 0 30px}.intro p{max-width:660px;margin:0}.student{font-size:14px;font-weight:700;letter-spacing:.06em;color:#6b5529}
+h1{font-size:clamp(31px,5vw,61px);line-height:1.2;margin:8px 0 10px;letter-spacing:-.035em}h2{font-size:21px;margin:0}
+.layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:22px}
+.card{background:#fffefa;padding:27px;border:1px solid var(--line);border-radius:16px}.card-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+.analysis{background:#e7efdf;border-color:#d3e0cb}.muted{color:var(--muted)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:13px 16px;margin-bottom:20px}
+label{display:block;font-size:14px;font-weight:bold}input{width:100%;padding:8px 11px;border:1px solid #aeb7a9;border-radius:6px;font:inherit;background:#fff;color:inherit}
+button{font:inherit;font-size:15px;font-weight:bold;padding:8px 13px;border-radius:7px;cursor:pointer}.primary{background:var(--green);color:#fff;border:1px solid var(--green)}.secondary{background:white;color:var(--green);border:1px solid #a9bcaf}
+#result h3{font:800 clamp(24px,4vw,45px)/1.2 system-ui;margin:21px 0 5px;color:#184c38;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;text-align:left}th,td{border-bottom:1px solid #c9d8ca;padding:6px}
+#error{color:#a42536;margin:9px 0 0}#error:empty{display:none}footer{padding:20px 0;display:flex;justify-content:space-between;color:var(--muted);font-size:14px}
+@media(max-width:730px){.wrap{width:calc(100% - 28px)}.layout{grid-template-columns:1fr}.card{padding:17px}footer{flex-direction:column}nav{gap:9px}}

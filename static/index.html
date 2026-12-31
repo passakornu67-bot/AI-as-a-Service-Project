@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeanCheck | จำแนกสายพันธุ์ถั่วแห้ง</title>
+<link rel="stylesheet" href="/static/site.css">
+<script src="/static/site.js" defer></script>
+</head>
+<body>
+<header><div class="wrap header"><a href="/" class="brand">BeanCheck</a><nav aria-label="เมนู"><a href="/">จำแนกเมล็ด</a><a href="/batch">ตรวจล็อต</a><a href="/docs">API</a></nav></div></header>
+<main class="wrap">
+<section class="intro">
+<p class="student">DIT323 / 6703492</p>
+<h1 id="page-title">จำแนกสายพันธุ์ถั่วแห้ง</h1>
+<p id="description">ป้อนค่ารูปร่างที่วัดจากเมล็ดถั่วหนึ่งเมล็ด ระบบจะทำนายจาก 7 สายพันธุ์ในชุดข้อมูล UCI</p>
+</section>
+<div class="layout">
+<section class="card">
+<form id="single">
+<div class="card-head"><h2>ค่าที่วัดได้</h2><button id="sample" type="button" class="secondary">ใช้ตัวอย่างจริง</button></div>
+<div class="fields" id="fields"></div>
+<button class="primary">จำแนกสายพันธุ์</button>
+</form>
+<form id="batch" hidden>
+<div class="card-head"><h2>ไฟล์ CSV</h2><button id="batch-sample" type="button" class="secondary">ทดสอบล็อตตัวอย่าง</button></div>
+<label for="csv">เลือกไฟล์ CSV</label>
+<input type="file" accept=".csv,text/csv" id="csv" required>
+<p class="muted">รับ 1–100 แถว หัวคอลัมน์ต้องตรงกับ 6 ช่องของหน้าจำแนกเมล็ด</p>
+<button class="primary">วิเคราะห์ล็อต</button>
+</form>
+<p id="error" role="alert"></p>
+</section>
+<section class="card analysis" aria-live="polite">
+<h2>ผลการจำแนก</h2>
+<p id="empty" class="muted">ผลจาก API จะแสดงที่นี่หลังส่งข้อมูล</p>
+<div id="result" hidden></div>
+</section>
+</div>
+<footer><a href="https://doi.org/10.24432/C50S4B">Dry Bean Dataset · UCI</a><span>ผลเป็นการจำแนกสายพันธุ์จากรูปทรง</span></footer>
+</main>
+</body>
+</html>

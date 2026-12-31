@@ -1,0 +1,65 @@
+{
+  "dataset": "https://doi.org/10.24432/C50S4B",
+  "train_rows": 10888,
+  "test_rows": 2723,
+  "accuracy": 0.9092912229159016,
+  "macro_f1": 0.9197180537854331,
+  "examples": {
+    "DERMASON": {
+      "Area": 36002.0,
+      "Perimeter": 700.889,
+      "MajorAxisLength": 257.88899,
+      "MinorAxisLength": 178.26865,
+      "Eccentricity": 0.7226,
+      "Roundness": 0.92095
+    },
+    "BOMBAY": {
+      "Area": 183825.0,
+      "Perimeter": 1594.423,
+      "MajorAxisLength": 582.22524,
+      "MinorAxisLength": 402.76205,
+      "Eccentricity": 0.72212,
+      "Roundness": 0.90867
+    },
+    "SIRA": {
+      "Area": 45595.0,
+      "Perimeter": 801.717,
+      "MajorAxisLength": 301.09283,
+      "MinorAxisLength": 193.50532,
+      "Eccentricity": 0.76614,
+      "Roundness": 0.89143
+    },
+    "SEKER": {
+      "Area": 45084.0,
+      "Perimeter": 763.811,
+      "MajorAxisLength": 261.1382,
+      "MinorAxisLength": 219.97787,
+      "Eccentricity": 0.53888,
+      "Roundness": 0.97109
+    },
+    "BARBUNYA": {
+      "Area": 61645.0,
+      "Perimeter": 952.199,
+      "MajorAxisLength": 335.13914,
+      "MinorAxisLength": 235.84397,
+      "Eccentricity": 0.71048,
+      "Roundness": 0.85438
+    },
+    "HOROZ": {
+      "Area": 54628.0,
+      "Perimeter": 943.267,
+      "MajorAxisLength": 388.26643,
+      "MinorAxisLength": 181.37582,
+      "Eccentricity": 0.88418,
+      "Roundness": 0.77154
+    },
+    "CALI": {
+      "Area": 64252.0,
+      "Perimeter": 966.933,
+      "MajorAxisLength": 378.93074,
+      "MinorAxisLength": 217.74626,
+      "Eccentricity": 0.81841,
+      "Roundness": 0.86358
+    }
+  }
+}
